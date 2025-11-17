@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# RAG specific
+chroma_db/
+*.pdf
+*.docx
+
+# System
+.DS_Store
+Thumbs.db
